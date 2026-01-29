@@ -1,0 +1,16 @@
+{
+"companyName": "G55.CO",
+"productName": "G55Game",
+"productVersion": "1.0",
+"dataUrl": "ab94568939c7329d0104ec88d7e6fa70.unityweb",
+"wasmCodeUrl": "f7538cb0c762ac8a5e2e382f98441bfc.unityweb",
+"wasmFrameworkUrl": "d184a8168365aa0e7325f3f2f25b6369.unityweb",
+"graphicsAPI": ["WebGL 2.0","WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "#231F20",
+"cacheControl": {"default": "must-revalidate"},
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.4.41f1"
+}
